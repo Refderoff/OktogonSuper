@@ -1,0 +1,17 @@
+{
+  "name": "transbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Bashirov Ivan Andreevich IS 1-23-2",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "google-translate-api-x": "^10.7.3",
+    "node-telegram-bot-api": "^1.1.2"
+  }
+}
